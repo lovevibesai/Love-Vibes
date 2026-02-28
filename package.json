@@ -22,7 +22,7 @@
     "devDependencies": {
         "@ionic/cli-framework-output": "^2.2.8",
         "cookie": "^1.1.1",
-        "undici": "^7.19.1"
+        "undici": "^7.19.2"
     },
     "dependencies": {
         "@capacitor/camera": "^8.0.0",
